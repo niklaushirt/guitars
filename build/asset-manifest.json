@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/guitars/static/css/main.e6c13ad2.css",
+    "main.js": "/guitars/static/js/main.1c6f08a2.js",
+    "static/js/453.8344f9b4.chunk.js": "/guitars/static/js/453.8344f9b4.chunk.js",
+    "index.html": "/guitars/index.html",
+    "main.e6c13ad2.css.map": "/guitars/static/css/main.e6c13ad2.css.map",
+    "main.1c6f08a2.js.map": "/guitars/static/js/main.1c6f08a2.js.map",
+    "453.8344f9b4.chunk.js.map": "/guitars/static/js/453.8344f9b4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.1c6f08a2.js"
+  ]
+}
